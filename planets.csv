@@ -1,0 +1,9 @@
+planet,mean_radius_km,mass_10^24kg,gravity_m_s2,orbital_period_days,mean_temperature_c,type,has_rings,moons
+Mercury,2439.7,0.33,3.7,88,167,Terrestrial,False,0
+Venus,6051.8,4.87,8.9,225,464,Terrestrial,False,0
+Earth,6371.0,5.97,9.8,365,15,Terrestrial,False,1
+Mars,3389.5,0.642,3.7,687,-65,Terrestrial,False,2
+Jupiter,69911,1898,24.8,4333,-110,Gas Giant,True,95
+Saturn,58232,568,10.4,10759,-140,Gas Giant,True,146
+Uranus,25362,86.8,8.9,30687,-195,Ice Giant,True,27
+Neptune,24622,102,11.2,60190,-200,Ice Giant,True,14
